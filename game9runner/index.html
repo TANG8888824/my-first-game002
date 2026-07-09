@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mini Super Mario Runner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="game-wrap">
+    <h1 class="title">MINI SUPER MARIO RUNNER: HURDLE DASH</h1>
+
+    <div class="hud">
+      <div class="hud-item">SCORE<br><span id="scoreVal">0</span></div>
+      <div class="hud-item">TIME<br><span id="timeVal">60</span></div>
+      <div class="hud-item">LIVES<br><span id="livesVal">❤️❤️❤️</span></div>
+    </div>
+
+    <div class="canvas-holder">
+      <canvas id="gameCanvas" width="900" height="300"></canvas>
+
+      <!-- Start overlay -->
+      <div id="startScreen" class="overlay">
+        <h2>พร้อมวิ่งหรือยัง?</h2>
+        <p>กด <b>SPACE</b> หรือ <b>แตะหน้าจอ</b> เพื่อกระโดด</p>
+        <p>โดดข้ามรั้ว (Hurdle) ให้ได้นาน 60 วินาที</p>
+        <button id="startBtn">เริ่มเกม</button>
+      </div>
+
+      <!-- Game over overlay -->
+      <div id="gameOverScreen" class="overlay hidden">
+        <h2 id="gameOverTitle">จบเกม!</h2>
+        <p id="gameOverReason"></p>
+        <p class="final-score">คะแนนสุดท้าย: <span id="finalScore">0</span></p>
+        <p class="refresh-note">รีเฟรชหน้าเว็บ (F5) เพื่อเล่นใหม่อีกครั้ง</p>
+      </div>
+    </div>
+
+    <p class="hint">🏃 Space / ลูกศรขึ้น / แตะจอ = กระโดด &nbsp;|&nbsp; โดดข้ามรั้วให้ครบ 60 วินาที</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
